@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.panel {
+    width: 300px;
+    padding: 20px;
+    background: #f8f9fa;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    overflow-y: auto;
+}
+
+.panel input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.panel button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: #1a73e8;
+    color: white;
+}
+
+.modes {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.modes button {
+    flex: 1;
+    background: #e0e0e0;
+    color: black;
+}
+
+.modes button.active {
+    background: #1a73e8;
+    color: white;
+}
+
+#map {
+    flex: 1;
+    height: 100vh;
+}
+
+/* 🔥 THIS FIXES DRAG ISSUE */
+.leaflet-routing-container {
+    display: none !important;
+}
+
+#info {
+    margin-top: 15px;
+    font-weight: bold;
+}
